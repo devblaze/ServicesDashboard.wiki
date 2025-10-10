@@ -1,1 +1,48 @@
-Welcome to the ServicesDashboard wiki!
+## ✨ Overview
+
+Services Dashboard is a comprehensive monitoring solution that combines real-time service health monitoring with AI-powered insights. It features an intuitive React frontend, a robust .NET backend, and seamless Docker integration for easy deployment and development.
+
+## 🚀 Key Features
+
+### 📊 Service Management & Monitoring
+- **Real-time Health Checks**: Continuous monitoring of service availability and response times
+- **Docker Container Integration**: Native Docker container management and monitoring
+- **Service Status Dashboard**: Visual indicators with uptime tracking and response metrics
+- **Automated Health Detection**: Smart service health assessment with configurable thresholds
+
+### 🔍 Intelligent Network Discovery
+- **Network Range Scanning**: Comprehensive CIDR-based network discovery (e.g., `192.168.1.0/24`)
+- **Single Host Analysis**: Detailed port scanning for individual hosts
+- **Service Recognition**: Automatic identification of common services (HTTP, SSH, databases)
+- **Banner Capture**: Service fingerprinting through banner analysis
+- **One-Click Integration**: Add discovered services directly to your monitoring dashboard
+
+![Network Discovery](./docs/images/network-discovery.png)
+
+### 🤖 AI-Powered Analysis
+- **Ollama Integration**: Local AI model integration for intelligent log analysis
+- **Smart Service Recognition**: AI-powered service type detection from network banners
+- **Automated Issue Detection**: Intelligent problem identification and resolution suggestions
+- **Log Pattern Analysis**: AI-driven insights from application logs
+- **Service Screenshot Analysis**: Visual service monitoring and analysis
+
+### 📝 Advanced Log Management
+- **Real-time Log Streaming**: Live log collection from Docker containers
+- **Remote Log Collection**: SSH-based log retrieval from remote servers
+- **Multi-format Support**: Support for various log formats and sources
+- **Advanced Filtering**: Search, filter, and export capabilities
+- **Historical Analysis**: Log retention and historical trend analysis
+
+[//]: # (![Log Analysis]&#40;./docs/images/log-analysis.png&#41;)
+
+### 🎨 Modern User Experience
+- **Responsive Design**: Optimized for desktop, tablet, and mobile devices
+- **Dark/Light Themes**: Automatic theme detection with manual override
+- **Real-time Updates**: Live data updates using React Query and WebSocket connections
+- **Smooth Animations**: Polished UI transitions and micro-interactions
+- **Accessibility**: WCAG compliant interface design
+
+![Dashboard UI](./docs/images/dashboard-ui.png)
+
+
+### Live Server Managment and Problem Resolution
