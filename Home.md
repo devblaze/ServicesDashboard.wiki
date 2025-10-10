@@ -46,3 +46,65 @@ Services Dashboard is a comprehensive monitoring solution that combines real-tim
 
 
 ### Live Server Managment and Problem Resolution
+
+## 🏗️ Architecture
+
+### System Overview
+- Frontend
+  - React
+  - TypeScript
+- Backend
+  - .NET 9
+  - EF Core
+- Database
+  - PostgreSQL
+- Integrations
+  - Docker
+  - Ollama AI
+  - Network Discovery
+
+## 🛠️ Technology Stack
+
+### Backend (.NET 9.0)
+- **ASP.NET Core 9.0** - High-performance web API framework
+- **Entity Framework Core** - Object-relational mapping (ORM)
+- **PostgreSQL** - Production-ready relational database
+- **Swagger/OpenAPI** - Interactive API documentation
+- **Docker SDK** - Native Docker container integration
+- **SSH.NET** - Secure Shell connectivity for remote operations
+- **System.Net.NetworkInformation** - Network discovery and port scanning
+
+### Frontend (React + TypeScript)
+- **React 19** - Modern UI library with concurrent features
+- **TypeScript 5.8.3** - Type-safe JavaScript development
+- **Vite 6.3.5** - Lightning-fast build tool and development server
+- **Tailwind CSS 4.1.11** - Utility-first CSS framework
+- **TanStack Query 5.83.0** - Powerful data fetching and caching
+- **Lucide React** - Beautiful, customizable icon library
+- **React Hook Form** - Performant forms with easy validation
+
+### Infrastructure & DevOps
+- **Docker & Docker Compose** - Containerization and orchestration
+- **PostgreSQL 16** - Database with advanced features
+- **Nginx** - Production web server and reverse proxy
+- **GitHub Actions** - CI/CD pipeline automation
+- **SonarQube** - Code quality analysis
+- **Ollama** - Local AI model integration (optional)
+
+## 📋 Prerequisites
+
+### Development Environment
+- **Docker Desktop** 4.0+ and **Docker Compose** 2.0+
+- **Node.js** 18+ with npm package manager
+- **.NET 9.0 SDK** for backend development
+- **Git** for version control
+
+### Production Environment
+- **Docker Engine** 20.10+ and **Docker Compose** 2.0+
+- **Minimum 2GB RAM** (4GB+ recommended)
+- **PostgreSQL** (handled by Docker in default setup)
+
+### Optional Components
+- **Ollama** for AI-powered log analysis
+- **SSH access** for remote log collection
+- **SSL certificates** for HTTPS in production
