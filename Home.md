@@ -33,7 +33,7 @@ Services Dashboard is a comprehensive monitoring solution that combines real-tim
 - **Advanced Filtering**: Search, filter, and export capabilities
 - **Historical Analysis**: Log retention and historical trend analysis
 
-[//]: # (![Log Analysis]&#40;./docs/images/log-analysis.png&#41;)
+[//]: # (![Log Analysis]&#40;https://github.com/devblaze/ServicesDashboard/blob/main/docs/images/network-discovery.png?raw=true&#41;)
 
 ### 🎨 Modern User Experience
 - **Responsive Design**: Optimized for desktop, tablet, and mobile devices
