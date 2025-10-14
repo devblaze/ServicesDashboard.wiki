@@ -2,13 +2,18 @@
 
 Services Dashboard is a comprehensive monitoring solution that combines real-time service health monitoring with AI-powered insights. It features an intuitive React frontend, a robust .NET backend, and seamless Docker integration for easy deployment and development.
 
-⚡ Quick Install
-One-Line Install (Linux/macOS/Raspberry Pi)
+## ⚡ Quick Install
+
+### One-Line Install (Linux/macOS/Raspberry Pi)
+
 Get started in seconds with our automated installer:
 
+```bash
 curl -fsSL https://github.com/nickantoniadis/ServicesDashboard/releases/latest/download/servicesdashboard-pizero-linux-arm.tar.gz | sudo tar -xzf - && cd servicesdashboard && sudo bash install.sh
-For other platforms:
+```
 
+**For other platforms:**
+```bash
 # Raspberry Pi 3/4 (32-bit)
 curl -fsSL https://github.com/nickantoniadis/ServicesDashboard/releases/latest/download/servicesdashboard-pi-linux-arm.tar.gz | sudo tar -xzf - && cd servicesdashboard && sudo bash install.sh
 
@@ -23,8 +28,10 @@ curl -fsSL https://github.com/nickantoniadis/ServicesDashboard/releases/latest/d
 
 # macOS (Apple Silicon)
 curl -fsSL https://github.com/nickantoniadis/ServicesDashboard/releases/latest/download/servicesdashboard-macos-arm64.tar.gz | tar -xzf - && cd servicesdashboard && sudo bash install.sh
-After installation:
+```
 
+**After installation:**
+```bash
 # Start the service
 sudo systemctl start servicesdashboard
 
@@ -36,7 +43,10 @@ sudo journalctl -u servicesdashboard -f
 
 # Access the dashboard
 # Navigate to http://your-ip:5050
-For Windows: Download the latest release from [GitHub Releases](https://github.com/nickantoniadis/ServicesDashboard/releases/latest) and run install.ps1 as Administrator.
+```
+
+**For Windows:**
+Download the latest release from [GitHub Releases](https://github.com/nickantoniadis/ServicesDashboard/releases/latest) and run `install.ps1` as Administrator.
 
 ## 🚀 Key Features
 
