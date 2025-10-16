@@ -100,5 +100,5 @@ The application uses PostgreSQL with automatic schema migration:
 The application supports multi-platform deployment:
 ```yaml
 # In compose.yaml
-services: frontend: platform: linux/amd64 # or linux/arm64 for Apple Silicon
+services -> frontend -> platform: linux/amd64 # or linux/arm64 for Apple Silicon
 ``` 
